@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Click & Earn Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      text-align: center;
+      padding: 40px;
+    }
+    .game-box {
+      background: #fff;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    #clickBtn {
+      background: #4caf50;
+      color: #fff;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+    #clickBtn:hover {
+      background: #45a049;
+    }
+    .ad-box {
+      width: 100%;
+      height: 120px;
+      background: #ddd;
+      border-radius: 10px;
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="game-box">
+    <h2>Click & Earn Game</h2>
+    <p>Clicks: <span id="count">0</span></p>
+    <button id="clickBtn">CLICK ME</button><div class="ad-box">
+  Your AdSense / Ad Network Ad will appear here
+</div>
+
+  </div>  <script>
+    let count = 0;
+    document.getElementById('clickBtn').addEventListener('click', function() {
+      count++;
+      document.getElementById('count').textContent = count;
+    });
+  </script></body>
+</html>
